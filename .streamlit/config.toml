@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+port = 8770
+runOnSave = false
+
+[theme]
+base = "light"
+primaryColor = "#1D6FE0"
